@@ -1,0 +1,21 @@
+
+
+*{
+    font-family: "Roboto", sans-serif;
+}
+h1,h2,h3{
+    font-family: "Bebas Neue", sans-serif;
+}
+
+/* .container{
+    max-width: ;
+} */
+
+.button-linear-gardient{
+    background: linear-gradient(
+        180deg,
+        rgba(164,188,70,1),
+        rgb(131, 158, 23),
+        
+    );
+}
